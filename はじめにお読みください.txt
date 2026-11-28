@@ -1,0 +1,17 @@
+﻿aMerge v2.0.5 — Claudeへの設定手順
+
+1. ZIPを解凍します。
+2. Claudeでプロジェクト「aMerge v2.0.5」を作成します。更新の場合は既存プロジェクト名を変更します。
+3. 01_指示 フォルダーの CLAUDE_PROJECT_INSTRUCTIONS.md を開き、全文をコピーします。Claudeの「指示」の右側の「編集」を押し、旧指示を全文置き換えて保存します。
+4. 「コンテキスト」を開きます。更新の場合は右上の「選択」で旧aMerge製品ファイルをすべて選び、左上のゴミ箱で削除します。利用者独自のファイルは削除しないでください。右上の「追加」から 02_コンテキスト フォルダーを指定します。
+5. プロジェクト名、指示のバージョン、以下のコンテキスト7件が登録され、旧製品ファイルが残っていないことを確認します。
+
+01_MERGE_RUNTIME.md
+02_MERGE_CONTRACTS.md
+03_MERGE_KNOWLEDGE.md
+04_MERGE_SHARED.md
+05_MERGE_WORKFLOW.md
+06_MERGE_VALIDATION.md
+07_MERGE_REFERENCE.md
+
+この説明書はClaudeに追加しません。「メモリ」「予定済み」の設定は不要です。
